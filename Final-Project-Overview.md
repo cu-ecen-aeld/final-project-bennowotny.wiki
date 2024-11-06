@@ -1,8 +1,8 @@
 # ECEN5713 Final Project Overview
 
-## Overview
-
 ## Motivation
+
+## Overview
 
 ## Build System
 
