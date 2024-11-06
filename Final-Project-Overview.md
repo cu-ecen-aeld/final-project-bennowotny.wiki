@@ -24,6 +24,6 @@ Many systems need to report their status to users, often to diagnose issues and 
 
 ## Group Overview
 
-All work in this project will be completed by me, Ben Nowotny (@bennowotny).
+All work in this project will be completed by me, Ben Nowotny (bennowotny).
 
 ## Schedule Page
