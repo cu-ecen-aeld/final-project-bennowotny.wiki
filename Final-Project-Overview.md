@@ -8,6 +8,8 @@ Many systems need to report their status to users, often to diagnose issues and 
 
 ## Overview
 
+This project seeks to add a remote RGB LED control service.  This allows remote systems to send network traffic to control a remote LED interface, which can be used to represent system status from a distance.  This system will use the Linux operating system to host application/networking code as well as the LED control capability.
+
 ## Build System
 
 ## Hardware Platform
