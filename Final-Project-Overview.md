@@ -10,19 +10,45 @@ Many systems need to report their status to users, often to diagnose issues and 
 
 This project seeks to add a remote RGB LED control service.  This allows remote systems to send network traffic to control a remote LED interface, which can be used to represent system status from a distance.  This system will use the Linux operating system to host application/networking code as well as the LED control capability.
 
+### Architecture and Dataflow
+
 ## Build System
+
+This project will use the Yocto build system (v5.0, Scarthgap) to create the image for the hardware target.  The build system may also make use of the QEMU emulation system for testing.
 
 ## Hardware Platform
 
+This project will use the Raspbarry Pi 3B hardware platform.  In practice, it may be more appropriate to use an equivalent board to something like the Raspberry Pi Zero (removing unneeded hardware interfaces, reducing costs).
+
 ## Open Source Projects Usage
+
+The only open source projects used in this design are the Yocto build system default components and the Linux kernel.
 
 ## Previous Course Content Usage
 
+This project will demonstrate the following course content:
+
+* Use of the Yocto build system
+* Developing a Linux userspace application
+* Creating a userspace network connection in Linux
+* Creation of a Linux kernel module
+* Linux file handling
+
 ## New Content Usage
+
+This project will extend the course content in the following ways:
+
+* Use of a hardware platform - deploying the project to a Raspberry Pi board.
+* Use of hardware peripherals in kernelspace - use of the PWM functions in a kernel module
+* Language extensions - Application code written in C++, stretch goal of writing the kernel module in Rust
 
 ## Shared Material
 
+This project idea comes from a previous semester (ECEN5823), where I implemented a similar project using a baremetal SiLabs chip with a Bluetooth stack.  While the overall idea for this project is the same, the software and hardware stack is completely different, allowing for the ability to exercise the content learned in ECEN5713.
+
 ## Project Structure
+
+All project files, including the application source and build system, are available [here](https://github.com/cu-ecen-aeld/final-project-bennowotny).  The associated [wiki](https://github.com/cu-ecen-aeld/final-project-bennowotny/wiki) links to the project documentation (including this proposal).
 
 ## Group Overview
 
