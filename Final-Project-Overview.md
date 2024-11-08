@@ -12,6 +12,8 @@ This project seeks to add a remote RGB LED control service.  This allows remote 
 
 ### Architecture and Dataflow
 
+![System Block Diagram](ECEN5713_SystemBlockDiagram.png)
+
 ## Build System
 
 This project will use the Yocto build system (v5.0, Scarthgap) to create the image for the hardware target.  The build system may also make use of the QEMU emulation system for testing.
