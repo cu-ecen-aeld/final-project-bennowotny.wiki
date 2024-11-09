@@ -1,4 +1,4 @@
-# ECEN5713 Final Project Overview
+# ECEN5713 Final Project Overview - Remote LED
 
 This page details the overview for my final project for ECEN5713, a remote LED control service.
 
@@ -14,7 +14,7 @@ This project seeks to add a remote RGB LED control service.  This allows remote 
 
 ![System Block Diagram](ECEN5713_SystemBlockDiagram.png)
 
-From the System Block Diagram, we can see the architecture and dataflow for the system.
+From the System Block Diagram, we can see the architecture and dataflow for the system.  External clients send network data to the Raspberry Pi board, the data is parsed into LED commands by the userspace application, and the commands are handled by a kernel module that dispatches PWM commands to the LED.
 
 ## Build System
 
@@ -24,9 +24,11 @@ This project will use the Yocto build system (v5.0, Scarthgap) to create the ima
 
 This project will use the Raspbarry Pi 3B hardware platform.  In practice, it may be more appropriate to use an equivalent board to something like the Raspberry Pi Zero (removing unneeded hardware interfaces, reducing costs).
 
+Due to hardware restrictions on this platform (needing 3 PWM channels but only having a single 2-channel PWM peripheral), PWM will be emulated using kernel timing.
+
 ## Open Source Projects Usage
 
-The only open source projects used in this design are the Yocto build system default components and the Linux kernel.
+The only open source projects used in this design are the Yocto build system default components and the Linux kernel.  Other drivers used (network drivers, hardware communication) are provided via the Linux kernel.
 
 ## Previous Course Content Usage
 
@@ -37,14 +39,14 @@ This project will demonstrate the following course content:
 * Creating a userspace network connection in Linux
 * Creation of a Linux kernel module
 * Linux file handling
+* Linux kernel timer usage
 
 ## New Content Usage
 
 This project will extend the course content in the following ways:
 
-* Use of a hardware platform - deploying the project to a Raspberry Pi board.
+* Use of a hardware platform - deploying the project to a Raspberry Pi board
 * Use of hardware peripherals in kernelspace - use of the PWM functions in a kernel module
-* Language extensions - Application code written in C++, stretch goal of writing the kernel module in Rust
 
 ## Shared Material
 
