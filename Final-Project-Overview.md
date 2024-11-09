@@ -61,3 +61,5 @@ All project files, including the application source and build system, are availa
 All work in this project will be completed by me, Ben Nowotny (bennowotny).
 
 ## Schedule Page
+
+The schedule for the project is available [here](https://github.com/users/bennowotny/projects/2).

@@ -9,3 +9,4 @@ Ben Nowotny
 |Document|Wiki Page|
 |---|---|
 |Project Proposal/Overview|[Final Project Overview](Final-Project-Overview)|
+|Project Schedule|[Project Schedule](https://github.com/users/bennowotny/projects/2)|
