@@ -24,11 +24,11 @@ This project will use the Yocto build system (v5.0, Scarthgap) to create the ima
 
 This project will use the Raspbarry Pi 3B hardware platform.  In practice, it may be more appropriate to use an equivalent board to something like the Raspberry Pi Zero (removing unneeded hardware interfaces, reducing costs).
 
-Due to hardware restrictions on this platform (needing 3 PWM channels but only having a single 2-channel PWM peripheral), PWM will be emulated using kernel timing.
+Due to hardware restrictions on this platform (needing 3 PWM channels but only having a single 2-channel PWM peripheral), PWM will be emulated using kernel timing on GPIO directly.
 
 ## Open Source Projects Usage
 
-The only open source projects used in this design are the Yocto build system default components and the Linux kernel.  Other drivers used (network drivers, hardware communication) are provided via the Linux kernel.
+The only open source projects used in this design are the Yocto build system default components and the Linux kernel.  Other drivers used (network drivers, hardware communication) are provided via the Linux kernel.  Documentation for the Linux Kernel can be found [here](https://kernel.org/).
 
 ## Previous Course Content Usage
 
@@ -41,12 +41,14 @@ This project will demonstrate the following course content:
 * Linux file handling
 * Linux kernel timer usage
 
+This project does not use previous course assignments; it seeks to create these components from-scratch.
+
 ## New Content Usage
 
 This project will extend the course content in the following ways:
 
 * Use of a hardware platform - deploying the project to a Raspberry Pi board
-* Use of hardware peripherals in kernelspace - use of the PWM functions in a kernel module
+* Use of hardware peripherals in kernelspace - use of the GPIO within a kernel module
 
 ## Shared Material
 
