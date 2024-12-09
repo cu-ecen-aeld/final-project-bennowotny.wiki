@@ -28,7 +28,9 @@ Due to hardware restrictions on this platform (needing 3 PWM channels but only h
 
 ## Open Source Projects Usage
 
-The only open source projects used in this design are the Yocto build system default components and the Linux kernel.  Other drivers used (network drivers, hardware communication) are provided via the Linux kernel.  Documentation for the Linux Kernel can be found [here](https://kernel.org/).
+The main open source projects used in this design are the Yocto build system default components and the Linux kernel.  Other drivers used (network drivers, hardware communication) are provided via the Linux kernel.  Documentation for the Linux Kernel can be found [here](https://kernel.org/).
+
+The [dropbear](https://matt.ucc.asn.au/dropbear/dropbear.html) package is also used to provide a debug interface to the design.  It does not suppoprt project functionality.
 
 ## Previous Course Content Usage
 
