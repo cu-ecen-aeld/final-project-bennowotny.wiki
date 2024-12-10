@@ -1,6 +1,6 @@
 # Final Project Video
 
-This links the demo video and outline for the Remote LED demo.
+This links the demo video and outline for the Remote LED demo and my (@bennowotny) contributions to it.
 
 ## Video
 
